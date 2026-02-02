@@ -1,0 +1,86 @@
+{
+    "jagruti": {
+        "title": "Jagruti 🌳",
+        "description": "The symbol of IIITH. No, I mean literally. This is THE LOGO of IIITH. A big hairy old banyan tree, probably older than a lot of us."
+    },
+    "forest": {
+        "title": "Forest 🌲",
+        "description": "You'll find a lot of snakes here. But don't worry, you already live among snakes all the time. Nothing to worry about here. *coughs in KASSI*"
+    },
+    "bakul": {
+        "title": "Bakul 🏠",
+        "description": "The boys hostel, one of the few, houses almost 500 boys. Famous for its long corridor. A walk around the corridor is good enough exercise."
+    },
+    "bakul_warehouse": {
+        "title": "Bakul Warehouse 📦",
+        "description": "Home to a few indoor game tables and where I'm currently being held captive, forced to write these descriptions."
+    },
+    "amphi": {
+        "title": "Amphi 🎭",
+        "description": "The colosseum of IIITH. No word of a lie, this is a very wonderful place to take your load off after exams. Maggi+Frooti+Amphi = Turu Lob"
+    },
+    "nilgiri": {
+        "title": "Nilgiri 🏛️",
+        "description": "Is one of the oldest buildings on campus. This was a government office back when IIIT wasn't there. Well, this cozy ex-government building has labs and storage rooms."
+    },
+    "bbc": {
+        "title": "BBC , JC , DAMMAM and Tantra ☕",
+        "description": "Bhaiyya Cheese Maggi!!!. Bhaiyya Paneer Dosa!!!. One of the 3 canteens, hands down the best coffee, and the only place where you can get a dosa whenever you want to."
+    },
+    "football_ground": {
+        "title": "Football Ground ⚽",
+        "description": "On an average IIITH evening, you would see people painfully trying to do exercise here. Other times, you may see flags around here for intra-college competition."
+    },
+    "parijat": {
+        "title": "Parijat 🌸",
+        "description": "The only girls hostel in IIITH. (Don't know what's inside)"
+    },
+    "kadamb": {
+        "title": "NBH/Kadamb 🍽️",
+        "description": "Kadamb mess, which supposedly stays empty for almost all of the week. Except when there's chicken biryani. You are going to have to wait in a circular-queue™ ® (trust me, I'm serious)."
+    },
+    "felicity_ground": {
+        "title": "Felicity Ground 🎉",
+        "description": "🪩 THE legendary ground that has been the venue of FELICITY since the beginning! This is where the Disco Edition magic happens! Also has volleyball, tennis courts."
+    },
+    "obh": {
+        "title": "OBH ✨",
+        "description": "🏠 Old Boys Hostel - One of the most beautiful hostels of IIIT Hyderabad! Has only one mess - North mess. Features a badminton court. Don't be surprised if you spot girls here and there (they're just here for the amazing mess food... probably)."
+    },
+    "jc": {
+        "title": "Devid 🛒",
+        "description": "The little things that matter. Wanna take a small break from your routine? Refresh your mind? Devid is here for you. Birthday nearing? You're gonna have your birthday beating here. *slapping chappal noises*"
+    },
+    "guesthouse": {
+        "title": "Guest House 🏡",
+        "description": "Wait, let me get my marker. *strikes guest*. Perfect. Call it g̵u̵e̵s̵t̵ house. I never see any guests in there anyway. But, one thing's for sure. The lawn is very pleasant. You can see peacocks early in the morning if you're lucky."
+    },
+    "music": {
+        "title": "Music Room🪩",
+        "description": "🎉 THE legendary ground where the Disco Edition magic happens! This is the heart of FELICITY 2026 - where all the groovy events, concerts, and celebrations take place. Get ready to dance!"
+    },
+    "aarogya": {
+        "title": "Aarogya 🏥",
+        "description": "Want a medical leave? This is your place. Don't ask me about treatment. Nope, no comments on that."
+    },
+    "vindhya": {
+        "title": "Vindhya 🔬",
+        "description": "Alright, brace yourselves. This building features A LOT of labs, I don't even know how many. Carry a map with you. I'm serious. Also, this houses CIE, the biggest startup incubator of India. *proud smile*."
+    },
+    "kcis": {
+        "title": "KCIS ❄️",
+        "description": "Home to the largest labs in IIITH. We find students sneaking into here mission-impossible style (using aliases). Well, who wouldn't want to study here. They have AC."
+    },
+    "himalaya": {
+        "title": "Himalaya 📚",
+        "description": "The actual college part of the college. Yes. The classrooms. Good place to doze off, except for the part where the slapping hand of the professor lands on your sleeping face."
+    },
+    "thub": {
+        "title": "T-Hub 🚀",
+        "description": "What? I don't know. I am not allowed in here."
+    },
+    "vc": {
+        "title": "VC 🍜",
+        "description": "Vindhya Canteen. Is very cool. Maybe it's the vibe it is set in. Among the trees, in the shade, after a long study session, have some food in VC."
+    }
+}
