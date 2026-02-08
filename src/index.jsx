@@ -5,6 +5,7 @@ import atlasPNG from "./assets/atlas/atlas.png";
 import mainMap from "./assets/iiit/4_layer_gameplay_optimization/4layers.json";
 import eventBoardSprite from "./assets/iiit/4_layer_gameplay_optimization/event_board_large.png";
 import DialogPlugin from "./components/DialogManager.jsx";
+import EventModal from "./components/EventModal.jsx";
 
 import EventsJSON from "./assets/content/events.json";
 
@@ -418,10 +419,16 @@ class IIITCampus extends Phaser.Scene {
         s_key = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.S);
         d_key = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.D);
 
+        // Initialize Event Modal
+        this.eventModal = new EventModal(this);
+
         // event objects
         const eventBoards = map.createFromObjects("event_layer", {
             key: "event-board",
         });
+
+        this.eventBoards = eventBoards;
+        this.nearbyBoard = null;
 
         eventBoards.forEach((board) => {
             // scale up
@@ -429,14 +436,48 @@ class IIITCampus extends Phaser.Scene {
             board.setSize(board.width * mapScale, board.height * mapScale);
             board.setDisplaySize(board.width, board.height);
 
-            // trigger dialog on collision
+            // Make physics enabled but no collision
             this.physics.world.enable(board);
             board.body.immovable = true;
-            this.physics.add.collider(player, board, (_, event) => {
-                const eventData = EventsJSON[event.name] || {};
-                this.sys.dialogs.setText(
-                    `[ ${eventData.title || ""} ]\n\n${eventData.description || ""}`
+
+            // Make interactive
+            board.setInteractive({ useHandCursor: true });
+
+            // Store event data reference
+            board.eventData = EventsJSON[board.name] || {};
+
+            // Click handler
+            board.on('pointerdown', () => {
+                // Only allow click if player is nearby
+                const distance = Phaser.Math.Distance.Between(
+                    player.x, player.y,
+                    board.x, board.y
                 );
+
+                // Check if player is within interaction range (about 150 pixels)
+                if (distance < 150) {
+                    this.eventModal.show(board.eventData);
+                } else {
+                    // Show hint to get closer
+                    this.sys.dialogs.setText(
+                        '🚶 Walk closer to the event board to view events!'
+                    );
+                }
+            });
+
+            // Hover effect when nearby
+            board.on('pointerover', () => {
+                const distance = Phaser.Math.Distance.Between(
+                    player.x, player.y,
+                    board.x, board.y
+                );
+                if (distance < 150) {
+                    board.setTint(0x3DD6D0); // Disco teal tint
+                }
+            });
+
+            board.on('pointerout', () => {
+                board.clearTint();
             });
         });
 
