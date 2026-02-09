@@ -2,16 +2,7 @@
     "jagruti": {
         "title": "Jagruti 🌳",
         "description": "The symbol of IIITH. No, I mean literally. This is THE LOGO of IIITH. A big hairy old banyan tree, probably older than a lot of us.",
-        "events": [
-            {
-                "name": "Morning Meditation Session",
-                "icon": "🧘",
-                "time": "6:00 AM - 7:00 AM",
-                "date": "Every Day",
-                "description": "Start your day with peaceful meditation under the ancient Jagruti tree.",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "forest": {
         "title": "Forest 🌲",
@@ -21,27 +12,18 @@
     "bakul": {
         "title": "Bakul 🏠",
         "description": "The boys hostel, one of the few, houses almost 500 boys. Famous for its long corridor. A walk around the corridor is good enough exercise.",
-        "events": [
-            {
-                "name": "Hostel Night Gaming Tournament",
-                "icon": "🎮",
-                "time": "8:00 PM - 12:00 AM",
-                "date": "Feb 15, 2026",
-                "description": "Epic gaming showdown! FIFA, CS:GO, and Valorant tournaments with amazing prizes!",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "bakul_warehouse": {
         "title": "Bakul Warehouse 📦",
         "description": "Home to a few indoor game tables and where I'm currently being held captive, forced to write these descriptions.",
         "events": [
             {
-                "name": "Table Tennis Championship",
-                "icon": "🏓",
-                "time": "4:00 PM - 7:00 PM",
-                "date": "Feb 12, 2026",
-                "description": "Annual table tennis championship. Show off your ping pong skills!",
+                "name": "Co-opium",
+                "icon": "🎮",
+                "time": "Whole day",
+                "date": "Feb 13-15, 2026",
+                "description": "Gaming event hosted by TGC. 3 canopies setup for the ultimate gaming experience.",
                 "registrationLink": ""
             }
         ]
@@ -49,70 +31,45 @@
     "amphi": {
         "title": "Amphi 🎭",
         "description": "The colosseum of IIITH. No word of a lie, this is a very wonderful place to take your load off after exams. Maggi+Frooti+Amphi = Turu Lob",
-        "events": [
-            {
-                "name": "Felicity Opening Ceremony",
-                "icon": "🎪",
-                "time": "6:00 PM - 9:00 PM",
-                "date": "Feb 20, 2026",
-                "description": "Grand opening ceremony of Felicity 2026 - The Disco Edition! Amazing performances and celebrity guest appearances!",
-                "registrationLink": ""
-            },
-            {
-                "name": "Stand-up Comedy Night",
-                "icon": "😂",
-                "time": "7:00 PM - 9:00 PM",
-                "date": "Feb 22, 2026",
-                "description": "Laugh your heart out with top comedians performing live!",
-                "registrationLink": ""
-            },
-            {
-                "name": "Cultural Night",
-                "icon": "🎭",
-                "time": "6:00 PM - 11:00 PM",
-                "date": "Feb 23, 2026",
-                "description": "Showcase of diverse cultural performances from across India.",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "nilgiri": {
         "title": "Nilgiri 🏛️",
         "description": "Is one of the oldest buildings on campus. This was a government office back when IIIT wasn't there. Well, this cozy ex-government building has labs and storage rooms.",
-        "events": []
+        "events": [
+            {
+                "name": "Ramp Walk Greenroom",
+                "icon": "👗",
+                "time": "2:00 PM - 6:00 PM",
+                "date": "Feb 15, 2026",
+                "description": "Rouge ramp walk greenroom at Saranga Hall. Get ready for the fashion show!",
+                "registrationLink": ""
+            }
+        ]
     },
     "bbc": {
         "title": "BBC , JC , DAMMAM and Tantra ☕",
         "description": "Bhaiyya Cheese Maggi!!!. Bhaiyya Paneer Dosa!!!. One of the 3 canteens, hands down the best coffee, and the only place where you can get a dosa whenever you want to.",
-        "events": [
-            {
-                "name": "Late Night Food Fiesta",
-                "icon": "🍜",
-                "time": "11:00 PM - 2:00 AM",
-                "date": "Feb 21-23, 2026",
-                "description": "Special late-night menu during Felicity! Maggi, dosas, and more available all night.",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "football_ground": {
         "title": "Football Ground ⚽",
         "description": "On an average IIITH evening, you would see people painfully trying to do exercise here. Other times, you may see flags around here for intra-college competition.",
         "events": [
             {
-                "name": "Inter-College Football Tournament",
+                "name": "Blitzball",
                 "icon": "⚽",
-                "time": "2:00 PM - 6:00 PM",
-                "date": "Feb 18-20, 2026",
-                "description": "Annual football championship. Form your teams and compete for glory!",
+                "time": "11:00 AM - 6:00 PM",
+                "date": "Feb 13-14, 2026",
+                "description": "Asec's Blitzball tournament on half court. Ground support by PEC for line marking, water, first aid.",
                 "registrationLink": ""
             },
             {
-                "name": "Morning Yoga Sessions",
-                "icon": "🧘",
-                "time": "6:30 AM - 7:30 AM",
-                "date": "Daily",
-                "description": "Free yoga sessions on the football ground. All levels welcome!",
+                "name": "Capture the Flag",
+                "icon": "🚩",
+                "time": "11:00 AM - 3:00 PM",
+                "date": "Feb 15, 2026",
+                "description": "Asec's Capture the Flag event on half court. Ground support by PEC for line marking, water, first aid.",
                 "registrationLink": ""
             }
         ]
@@ -127,11 +84,19 @@
         "description": "Kadamb mess, which supposedly stays empty for almost all of the week. Except when there's chicken biryani. You are going to have to wait in a circular-queue™ ® (trust me, I'm serious).",
         "events": [
             {
-                "name": "Special Biryani Day",
-                "icon": "🍛",
-                "time": "12:00 PM - 2:00 PM",
-                "date": "Every Sunday",
-                "description": "The legendary chicken biryani that brings everyone to the mess!",
+                "name": "Spray Painting",
+                "icon": "🎨",
+                "time": "4:00 PM - 7:00 PM",
+                "date": "Feb 13, 2026",
+                "description": "ArtSoc's spray painting event at Kadamba Road. Standees for flex provided.",
+                "registrationLink": ""
+            },
+            {
+                "name": "Face Painting",
+                "icon": "🎭",
+                "time": "3:00 PM - 7:00 PM",
+                "date": "Feb 15, 2026",
+                "description": "ArtSoc's face painting event at Kadamba Road.",
                 "registrationLink": ""
             }
         ]
@@ -139,54 +104,12 @@
     "felicity_ground": {
         "title": "Felicity Ground 🎉",
         "description": "🪩 THE legendary ground that has been the venue of FELICITY since the beginning! This is where the Disco Edition magic happens! Also has volleyball, tennis courts.",
-        "events": [
-            {
-                "name": "Main Stage Concerts",
-                "icon": "🎸",
-                "time": "7:00 PM - 12:00 AM",
-                "date": "Feb 20-23, 2026",
-                "description": "Live performances by top artists! Get ready to groove to the disco beats!",
-                "registrationLink": ""
-            },
-            {
-                "name": "DJ Night - Disco Edition",
-                "icon": "🪩",
-                "time": "9:00 PM - 2:00 AM",
-                "date": "Feb 21, 2026",
-                "description": "The ultimate disco night with celebrity DJs spinning the best tracks!",
-                "registrationLink": ""
-            },
-            {
-                "name": "Food Festival",
-                "icon": "🍕",
-                "time": "5:00 PM - 11:00 PM",
-                "date": "Feb 20-23, 2026",
-                "description": "Sample cuisines from all over India at the grand food festival!",
-                "registrationLink": ""
-            },
-            {
-                "name": "Sports Fest Finals",
-                "icon": "🏆",
-                "time": "3:00 PM - 7:00 PM",
-                "date": "Feb 23, 2026",
-                "description": "Finals of all sports tournaments. Cheer for your teams!",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "obh": {
         "title": "OBH ✨",
         "description": "🏠 Old Boys Hostel - One of the most beautiful hostels of IIIT Hyderabad! Has only one mess - North mess. Features a badminton court. Don't be surprised if you spot girls here and there (they're just here for the amazing mess food... probably).",
-        "events": [
-            {
-                "name": "Badminton Tournament",
-                "icon": "🏸",
-                "time": "5:00 PM - 8:00 PM",
-                "date": "Feb 16-18, 2026",
-                "description": "Singles and doubles badminton championship. Register your team!",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "jc": {
         "title": "Devid 🛒",
@@ -196,71 +119,28 @@
     "guesthouse": {
         "title": "Guest House 🏡",
         "description": "Wait, let me get my marker. *strikes guest*. Perfect. Call it g̵u̵e̵s̵t̵ house. I never see any guests in there anyway. But, one thing's for sure. The lawn is very pleasant. You can see peacocks early in the morning if you're lucky.",
-        "events": [
-            {
-                "name": "Bird Watching Morning Walk",
-                "icon": "🦚",
-                "time": "6:00 AM - 7:00 AM",
-                "date": "Every Weekend",
-                "description": "Spot peacocks and other birds in the beautiful guest house lawn.",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "music": {
         "title": "Music Room🪩",
         "description": "🎉 THE legendary ground where the Disco Edition magic happens! This is the heart of FELICITY 2026 - where all the groovy events, concerts, and celebrations take place. Get ready to dance!",
-        "events": [
-            {
-                "name": "Battle of the Bands",
-                "icon": "🎸",
-                "time": "6:00 PM - 10:00 PM",
-                "date": "Feb 19, 2026",
-                "description": "College bands compete for the ultimate title! Rock, pop, EDM - all genres welcome!",
-                "registrationLink": ""
-            },
-            {
-                "name": "Open Mic Night",
-                "icon": "🎤",
-                "time": "7:00 PM - 9:00 PM",
-                "date": "Every Friday",
-                "description": "Show off your singing, standup, or poetry skills at our weekly open mic!",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "aarogya": {
         "title": "Aarogya 🏥",
         "description": "Want a medical leave? This is your place. Don't ask me about treatment. Nope, no comments on that.",
-        "events": [
-            {
-                "name": "Health Checkup Camp",
-                "icon": "⚕️",
-                "time": "10:00 AM - 4:00 PM",
-                "date": "Feb 14, 2026",
-                "description": "Free health checkup camp for all students. Get your vitals checked!",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "vindhya": {
         "title": "Vindhya 🔬",
         "description": "Alright, brace yourselves. This building features A LOT of labs, I don't even know how many. Carry a map with you. I'm serious. Also, this houses CIE, the biggest startup incubator of India. *proud smile*.",
         "events": [
             {
-                "name": "Tech Expo & Hackathon",
-                "icon": "💻",
-                "time": "9:00 AM - 9:00 PM",
-                "date": "Feb 17-18, 2026",
-                "description": "24-hour hackathon followed by tech expo. Build innovative solutions and win prizes!",
-                "registrationLink": ""
-            },
-            {
-                "name": "Startup Pitch Competition",
-                "icon": "🚀",
-                "time": "2:00 PM - 6:00 PM",
-                "date": "Feb 19, 2026",
-                "description": "Present your startup idea to industry experts and win funding!",
+                "name": "Photo Date",
+                "icon": "📷",
+                "time": "4:00 PM - 6:30 PM",
+                "date": "Feb 14, 2026",
+                "description": "Pentaprism's photography event at SH2. Create memorable photo moments!",
                 "registrationLink": ""
             }
         ]
@@ -270,11 +150,11 @@
         "description": "Home to the largest labs in IIITH. We find students sneaking into here mission-impossible style (using aliases). Well, who wouldn't want to study here. They have AC.",
         "events": [
             {
-                "name": "AI/ML Workshop Series",
-                "icon": "🤖",
-                "time": "3:00 PM - 6:00 PM",
-                "date": "Feb 10-14, 2026",
-                "description": "Learn cutting-edge AI and Machine Learning techniques from experts.",
+                "name": "IIIT MUN",
+                "icon": "🌐",
+                "time": "9:00 AM - 5:00 PM",
+                "date": "Feb 13, 2026",
+                "description": "DebSoc's Model United Nations at KRB Auditorium. Engage in diplomatic debates!",
                 "registrationLink": ""
             }
         ]
@@ -284,19 +164,107 @@
         "description": "The actual college part of the college. Yes. The classrooms. Good place to doze off, except for the part where the slapping hand of the professor lands on your sleeping face.",
         "events": [
             {
-                "name": "Academic Quiz Competition",
-                "icon": "🧠",
-                "time": "4:00 PM - 7:00 PM",
-                "date": "Feb 16, 2026",
-                "description": "Test your knowledge across various subjects. Inter-college quiz competition!",
+                "name": "Midnight AV Quiz",
+                "icon": "🌙",
+                "time": "12:00 AM - 3:00 AM",
+                "date": "Feb 12, 2026",
+                "description": "TVRQC's midnight quiz at H105. Test your AV knowledge in the middle of the night!",
                 "registrationLink": ""
             },
             {
-                "name": "Guest Lecture Series",
-                "icon": "👨‍🏫",
-                "time": "5:00 PM - 6:30 PM",
-                "date": "Weekly on Thursdays",
-                "description": "Industry experts and alumni share insights on technology and career.",
+                "name": "Royal Rumble",
+                "icon": "♟️",
+                "time": "9:00 AM - 5:00 PM",
+                "date": "Feb 13, 2026",
+                "description": "Chess Club's tournament at Himalaya 2nd floor. Battle it out on the board!",
+                "registrationLink": ""
+            },
+            {
+                "name": "Treasure Hunt",
+                "icon": "🗺️",
+                "time": "2:00 PM - 5:00 PM",
+                "date": "Feb 13, 2026",
+                "description": "LitClub's treasure hunt starting at H105. Follow the clues!",
+                "registrationLink": ""
+            },
+            {
+                "name": "Pic-a-Boo",
+                "icon": "📸",
+                "time": "11:00 AM - 1:30 PM",
+                "date": "Feb 13, 2026",
+                "description": "Pentaprism's photography event at H205. Capture the perfect shot!",
+                "registrationLink": ""
+            },
+            {
+                "name": "ZEST Western",
+                "icon": "💃",
+                "time": "12:00 PM - 8:00 PM",
+                "date": "Feb 13, 2026",
+                "description": "TDC's Western dance competition at Alumni Lounge + Himalaya rooms. Expected participation: 70.",
+                "registrationLink": ""
+            },
+            {
+                "name": "Ollywood Casino",
+                "icon": "🎰",
+                "time": "11:00 AM - 2:00 PM",
+                "date": "Feb 14, 2026",
+                "description": "Cyclorama's casino-themed event at H105. Try your luck!",
+                "registrationLink": ""
+            },
+            {
+                "name": "LitWit",
+                "icon": "📚",
+                "time": "12:00 PM - 4:00 PM",
+                "date": "Feb 14, 2026",
+                "description": "LitClub's literary event at H103, H104. Test your wit and wordplay!",
+                "registrationLink": ""
+            },
+            {
+                "name": "Thank you, next friend",
+                "icon": "🏳️‍🌈",
+                "time": "4:30 PM - 7:00 PM",
+                "date": "Feb 14, 2026",
+                "description": "Queer's event at H103, H104. Celebrate friendship and inclusivity!",
+                "registrationLink": ""
+            },
+            {
+                "name": "The Guesser Games",
+                "icon": "🎯",
+                "time": "2:00 PM - 4:00 PM",
+                "date": "Feb 14, 2026",
+                "description": "Adventure Group's guessing games at H105. Put your instincts to the test!",
+                "registrationLink": ""
+            },
+            {
+                "name": "Zest Classical",
+                "icon": "🩰",
+                "time": "1:30 PM - 6:00 PM",
+                "date": "Feb 14, 2026",
+                "description": "TDC's Classical dance competition at KRB Auditorium. Showcase traditional dance forms!",
+                "registrationLink": ""
+            },
+            {
+                "name": "Zest Classical (Green rooms)",
+                "icon": "👗",
+                "time": "11:00 AM - 6:00 PM",
+                "date": "Feb 14, 2026",
+                "description": "TDC's Zest Classical greenrooms at Alumni Lounge / Himalaya rooms. Expected participation: 35.",
+                "registrationLink": ""
+            },
+            {
+                "name": "General Quiz",
+                "icon": "🧠",
+                "time": "2:00 PM - 5:00 PM",
+                "date": "Feb 15, 2026",
+                "description": "TVRQC's general quiz at KRB Auditorium. Test your knowledge across all topics!",
+                "registrationLink": ""
+            },
+            {
+                "name": "Design Battles",
+                "icon": "🎨",
+                "time": "3:00 PM - 6:00 PM",
+                "date": "Feb 15, 2026",
+                "description": "Decore's design competition at H105. Showcase your creative design skills!",
                 "registrationLink": ""
             }
         ]
@@ -309,16 +277,7 @@
     "vc": {
         "title": "VC 🍜",
         "description": "Vindhya Canteen. Is very cool. Maybe it's the vibe it is set in. Among the trees, in the shade, after a long study session, have some food in VC.",
-        "events": [
-            {
-                "name": "Chai Pe Charcha",
-                "icon": "☕",
-                "time": "5:00 PM - 6:30 PM",
-                "date": "Every Wednesday",
-                "description": "Informal discussions over chai. Meet fellow students and exchange ideas!",
-                "registrationLink": ""
-            }
-        ]
+        "events": []
     },
     "room123": {
         "title": "Room 123 🔧",
