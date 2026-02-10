@@ -314,6 +314,29 @@
                  "width":0,
                  "x":571,
                  "y":793.75
+                }, 
+                {
+                 "height":16,
+                 "id":74,
+                 "name":"room123",
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":15.3333333333333,
+                 "x":920.666666666667,
+                 "y":14
+                }, 
+                {
+                 "height":0,
+                 "id":74,
+                 "name":"uncles",
+                 "point":true,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":62.6666666666667,
+                 "y":1476.66666666667
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -322,7 +345,7 @@
          "y":0
         }],
  "nextlayerid":15,
- "nextobjectid":74,
+ "nextobjectid":77,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.8.2",
