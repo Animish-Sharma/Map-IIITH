@@ -2,6 +2,7 @@ const webpack = require('webpack');
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const { CleanWebpackPlugin } = require('clean-webpack-plugin');
+const CopyWebpackPlugin = require('copy-webpack-plugin');
 
 module.exports = {
     mode: 'development',
@@ -39,10 +40,10 @@ module.exports = {
         hot: true,
         host: '0.0.0.0',
         port: 3000,
-        openPage: 'landing.html',
+        openPage: 'index.html',
         historyApiFallback: {
             rewrites: [
-                { from: /^\/$/, to: '/landing.html' }
+                { from: /^\/$/, to: '/index.html' }
             ]
         }
     },
@@ -55,7 +56,18 @@ module.exports = {
             WEBGL_RENDERER: JSON.stringify(true),
         }),
         new HtmlWebpackPlugin({
-            template: './index.html',
+            template: './game.html',
+            filename: 'game.html'
         }),
+        new CopyWebpackPlugin({
+            patterns: [
+                { from: 'index.html', to: 'index.html' },
+                { from: 'navigation.html', to: 'navigation.html' },
+                { from: 'tech-team.html', to: 'tech-team.html' },
+                { from: 'redirect.html', to: 'redirect.html' },
+                { from: 'path-builder.html', to: 'path-builder.html' },
+                { from: 'src', to: 'src' }
+            ]
+        })
     ],
 };

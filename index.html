@@ -1,165 +1,95 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Felicity 2026 - The Disco Edition | Campus Map</title>
+    <title>IIITH Disco Experience | Choose Your Path</title>
     <meta name="description"
-        content="Interactive campus map for Felicity 2026 - The Disco Edition at IIIT Hyderabad. Explore the campus in retro disco style!">
+        content="Welcome to the IIITH Disco Map Experience. Choose between interactive gameplay or pure navigation.">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="src/components/EventModal.css">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
 
-        body {
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: linear-gradient(135deg, #1A1A2E 0%, #16213E 50%, #0F3460 100%);
-            overflow: hidden;
-        }
-
-        /* Retro disco scanlines effect */
-        body::before {
-            content: "";
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            background: repeating-linear-gradient(0deg,
-                    rgba(0, 0, 0, 0.1),
-                    rgba(0, 0, 0, 0.1) 1px,
-                    transparent 1px,
-                    transparent 2px);
-            z-index: 1000;
-        }
-
-        #root {
-            position: relative;
-            z-index: 1;
-        }
-
-        canvas {
-            image-rendering: pixelated;
-            image-rendering: crisp-edges;
-        }
-    </style>
+    <link rel="stylesheet" href="src/landing/landing.css">
 </head>
 
 <body>
-    <noscript>You need to enable JavaScript to experience Felicity 2026 - The Disco Edition!</noscript>
-    <div id="root"></div>
-
-    <div class="footer">
-        Made with <span class="heart">💖</span> by
-        <a href="tech-team.html" class="name">Tech Team</a>
+    <!-- Animated Background -->
+    <div class="disco-bg">
+        <div class="light-beam beam-1"></div>
+        <div class="light-beam beam-2"></div>
+        <div class="light-beam beam-3"></div>
+        <div class="light-beam beam-4"></div>
+        <div class="grid-overlay"></div>
     </div>
 
-    <style>
-        .footer {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            text-align: center;
-            color: #fff;
-            font-family: 'Press Start 2P', monospace;
-            font-size: 12px;
-            z-index: 2000;
-            pointer-events: none;
-            text-shadow: 2px 2px 0px #000;
-            opacity: 1;
-            padding: 15px 0;
-            background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
-        }
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle Music">
+        🔊
+    </button>
 
-        .name {
-            color: #3DD6D0;
-            text-shadow: 0 0 5px #3DD6D0, 0 0 10px #3DD6D0;
-            animation: glow 2s ease-in-out infinite alternate;
-            display: inline-block;
-            margin: 0 5px;
-            pointer-events: auto;
-            text-decoration: none;
-            cursor: pointer;
-        }
+    <audio id="bgMusic" loop>
+        <source src="src/landing/disco-music.mp3" type="audio/mpeg">
+    </audio>
 
-        .name:nth-child(2) {
-            animation-delay: 0.5s;
-            color: #E84C88;
-            text-shadow: 0 0 5px #E84C88, 0 0 10px #E84C88;
-        }
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <h1 class="title">
+                <span class="glitch" data-text="IIITH">IIITH</span>
+                <span class="subtitle">DISCO MAP EXPERIENCE</span>
+            </h1>
+            <p class="tagline">Choose your path. Explore your campus.</p>
+        </header>
 
-        .name:nth-child(3) {
-            animation-delay: 1.0s;
-            color: #F5D547;
-            text-shadow: 0 0 5px #F5D547, 0 0 10px #F5D547;
-        }
+        <!-- Options Section -->
+        <div class="options-container">
+            <!-- Option 1: Map Game -->
+            <div class="option-card game-card">
+                <div class="card-glow"></div>
+                <div class="card-content">
+                    <div class="icon game-icon">🎮</div>
+                    <h2 class="card-title">IIITH Map Game</h2>
+                    <p class="card-description">
+                        Immersive interactive experience with characters, gameplay, and exploration
+                    </p>
+                    <button class="cta-button game-button" onclick="goToGame()">
+                        <span class="button-text">Start Game</span>
+                        <span class="button-glow"></span>
+                    </button>
+                </div>
+            </div>
 
-        .name:nth-child(4) {
-            animation-delay: 1.5s;
-            color: #2ECC71;
-            text-shadow: 0 0 5px #2ECC71, 0 0 10px #2ECC71;
-        }
+            <!-- Option 2: Navigation Mode -->
+            <div class="option-card nav-card">
+                <div class="card-glow"></div>
+                <div class="card-content">
+                    <div class="icon nav-icon">🧭</div>
+                    <h2 class="card-title">Campus Navigation</h2>
+                    <p class="card-description">
+                        Clean directional map with highlighted routes and landmarks
+                    </p>
+                    <button class="cta-button nav-button" onclick="goToNav()">
+                        <span class="button-text">Navigate Campus</span>
+                        <span class="button-glow"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
 
-        .name:nth-child(5) {
-            animation-delay: 2.0s;
-            color: #9B59B6;
-            text-shadow: 0 0 5px #9B59B6, 0 0 10px #9B59B6;
-        }
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with <span class="heart">💖</span> by <a href="tech-team.html" class="tech-link">Tech Team</a></p>
+        </footer>
+    </div>
 
-        .heart {
-            color: #ff0055;
-            animation: beat 1s infinite;
-            display: inline-block;
-        }
+    <script src="src/landing/landing.js"></script>
+</body>
 
-        @keyframes beat {
-
-            0%,
-            100% {
-                transform: scale(1);
-            }
-
-            50% {
-                transform: scale(1.3);
-            }
-        }
-
-        @keyframes glow {
-            from {
-                text-shadow: 0 0 5px currentColor, 0 0 10px currentColor;
-            }
-
-            to {
-                text-shadow: 0 0 10px currentColor, 0 0 20px currentColor, 0 0 30px currentColor;
-            }
-        }
-
-        /* Mobile Responsive Styles */
-        @media (max-width: 600px) {
-            .footer {
-                font-size: 8px;
-                bottom: 5px;
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                padding: 0 10px;
-                padding-bottom: 5px;
-            }
-
-            .name {
-                margin: 2px 4px;
-            }
-        }
-    </style>
+</html>

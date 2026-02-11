@@ -31,46 +31,46 @@ const toggleRoutesBtn = document.getElementById('toggleRoutes');
 // Based on the actual tilemap data and visual inspection of world.png
 const routes = [
     {
-        name: "Main Gate → Felicity Ground",
-        color: "#ff00ff",
-        glowColor: "rgba(255, 0, 255, 0.6)",
-        points: [
-            { x: 100, y: 1000 },     // Main gate area (bottom left)
-            { x: 300, y: 900 },
-            { x: 500, y: 820 },
-            { x: 700, y: 760 },
-            { x: 900, y: 720 },
-            { x: 1050, y: 700 },
-            { x: 1237, y: 694 },     // Felicity ground
-        ]
-    },
-    {
-        name: "Main Gate → Himalaya",
-        color: "#00ffff",
-        glowColor: "rgba(0, 255, 255, 0.6)",
-        points: [
-            { x: 100, y: 1000 },     // Main gate
-            { x: 200, y: 920 },
-            { x: 280, y: 840 },
-            { x: 320, y: 760 },
-            { x: 360, y: 700 },
-            { x: 401, y: 669 },      // Himalaya
-        ]
-    },
-    {
-        name: "Felicity Ground → Himalaya",
-        color: "#ffff00",
-        glowColor: "rgba(255, 255, 0, 0.6)",
-        points: [
-            { x: 1237, y: 694 },     // Felicity ground
-            { x: 1100, y: 693 },
-            { x: 950, y: 691 },
-            { x: 800, y: 688 },
-            { x: 650, y: 683 },
-            { x: 500, y: 677 },
-            { x: 401, y: 669 },      // Himalaya
-        ]
-    }
+    name: "Main Gate to Felicity Ground",
+    color: "#ff00ff",
+    glowColor: "rgba(255, 0, 255, 0.6)",
+    points: [
+        { x: 160, y: 1513 },
+        { x: 173, y: 1324 },
+        { x: 1065, y: 1320 },
+        { x: 1065, y: 667 },
+        { x: 1104, y: 674 },
+        { x: 1111, y: 579 },
+        { x: 1239, y: 574 },
+    ]
+},
+
+{
+    name: "Main Gate to Himalya",
+    color: "#09c6e7ff",
+    glowColor: "rgba(15, 205, 230, 0.93)",
+    points: [
+        { x: 165, y: 1534 },
+        { x: 165, y: 1331 },
+        { x: 621, y: 1323 },
+        { x: 621, y: 880 },
+        { x: 416, y: 874 },
+        { x: 403, y: 828 },
+    ]
+},
+{
+    name: "Felicity Ground To Himalya",
+    color: "#eeff00",
+    glowColor: "rgba(252, 244, 3, 0.6)",
+    points: [
+        { x: 1107, y: 662 },
+        { x: 1102, y: 705 },
+        { x: 1076, y: 705 },
+        { x: 1071, y: 882 },
+        { x: 404, y: 871 },
+        { x: 401, y: 822 },
+    ]
+}
 ];
 
 // Animation state
