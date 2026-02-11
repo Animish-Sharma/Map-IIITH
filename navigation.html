@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>IIITH Campus Navigation | Disco Mode</title>
+    <meta name="description" content="Navigate IIIT Hyderabad campus with highlighted routes and landmarks">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="src/navigation/navigation.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="nav-header">
+        <button class="back-button" onclick="goBack()">
+            ← Back
+        </button>
+        <h1 class="nav-title">Campus Navigation</h1>
+        <div class="header-controls">
+            <button class="toggle-routes" id="toggleRoutes" title="Toggle Route Labels">
+                🗺️
+            </button>
+        </div>
+    </header>
+
+    <!-- Map Container -->
+    <div class="map-container" id="mapContainer">
+        <div class="map-wrapper" id="mapWrapper">
+            <!-- Campus Map Image -->
+            <img src="src/assets/iiit/3_layer_conversion/feli.png" id="campusMapImage" alt="IIITH Campus Map"
+                class="campus-map-image">
+
+            <!-- Routes Overlay Canvas -->
+            <canvas id="routesCanvas" class="routes-canvas"></canvas>
+        </div>
+    </div>
+
+    <!-- Map Controls -->
+    <div class="map-controls">
+        <button class="control-btn zoom-in" id="zoomIn" title="Zoom In">
+            <span>+</span>
+        </button>
+        <button class="control-btn zoom-out" id="zoomOut" title="Zoom Out">
+            <span>−</span>
+        </button>
+        <button class="control-btn reset-view" id="resetView" title="Reset View">
+            <span>⟲</span>
+        </button>
+    </div>
+
+    <!-- Instructions Panel -->
+    <div class="instructions-panel" id="instructionsPanel">
+        <button class="close-instructions" onclick="closeInstructions()">✕</button>
+        <h3>Navigation Controls</h3>
+        <ul>
+            <li><strong>Zoom:</strong> Mouse scroll / Pinch gesture / +/− buttons</li>
+            <li><strong>Pan:</strong> Click & drag / Touch & drag</li>
+            <li><strong>Reset:</strong> Click reset button or press R</li>
+            <li><strong>Toggle Routes:</strong> Click 🗺️ button or press T</li>
+        </ul>
+        <div class="route-legend">
+            <h4>Routes:</h4>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #ff00ff;"></span>
+                <span>Main Gate → Felicity Ground</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #00ffff;"></span>
+                <span>Main Gate → Himalaya</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #ffff00;"></span>
+                <span>Felicity Ground → Himalaya</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="nav-footer">
+        <p>Made with <span class="heart">💖</span> by <a href="tech-team.html" class="tech-link">Tech Team</a></p>
+    </footer>
+
+    <script src="src/navigation/navigation.js"></script>
+</body>
+
+</html>

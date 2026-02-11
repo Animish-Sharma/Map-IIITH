@@ -32,7 +32,7 @@
     height: 100%;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    background: rgba(26, 26, 46, 0.7);
+    background: rgba(30, 24, 18, 0.75);
     animation: fadeIn 0.3s ease;
 }
 
@@ -41,6 +41,7 @@
         opacity: 0;
         backdrop-filter: blur(0px);
     }
+
     to {
         opacity: 1;
         backdrop-filter: blur(10px);
@@ -53,11 +54,11 @@
     width: 90%;
     max-width: 700px;
     max-height: 85vh;
-    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    background: linear-gradient(135deg, #2d2416 0%, #3d311f 100%);
     border-radius: 20px;
-    border: 3px solid #E84C88;
-    box-shadow: 0 20px 60px rgba(232, 76, 136, 0.4),
-                0 0 40px rgba(61, 214, 208, 0.2);
+    border: 3px solid #b8860b;
+    box-shadow: 0 20px 60px rgba(218, 165, 32, 0.3),
+        0 0 40px rgba(184, 134, 11, 0.2);
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -69,6 +70,7 @@
         transform: scale(0.8) translateY(-50px);
         opacity: 0;
     }
+
     to {
         transform: scale(1) translateY(0);
         opacity: 1;
@@ -77,12 +79,12 @@
 
 /* Modal Header */
 .event-modal-header {
-    background: linear-gradient(90deg, #E84C88 0%, #9B59B6 100%);
+    background: linear-gradient(90deg, #8b6914 0%, #daa520 100%);
     padding: 20px 25px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 2px solid rgba(61, 214, 208, 0.3);
+    border-bottom: 2px solid rgba(218, 165, 32, 0.3);
 }
 
 .event-modal-header h2 {
@@ -117,13 +119,13 @@
 /* Location Info */
 .event-modal-location {
     padding: 20px 25px;
-    background: rgba(61, 214, 208, 0.1);
-    border-bottom: 1px solid rgba(61, 214, 208, 0.2);
+    background: rgba(218, 165, 32, 0.1);
+    border-bottom: 1px solid rgba(218, 165, 32, 0.2);
 }
 
 .location-description {
     margin: 0;
-    color: #F5D547;
+    color: #f0e68c;
     font-size: 16px;
     line-height: 1.6;
     text-align: center;
@@ -135,7 +137,7 @@
     overflow-y: auto;
     padding: 25px;
     scrollbar-width: thin;
-    scrollbar-color: #E84C88 rgba(255, 255, 255, 0.1);
+    scrollbar-color: #b8860b rgba(255, 255, 255, 0.1);
 }
 
 .event-modal-events::-webkit-scrollbar {
@@ -148,26 +150,26 @@
 }
 
 .event-modal-events::-webkit-scrollbar-thumb {
-    background: #E84C88;
+    background: #b8860b;
     border-radius: 10px;
 }
 
 .event-modal-events::-webkit-scrollbar-thumb:hover {
-    background: #3DD6D0;
+    background: #daa520;
 }
 
 .events-section-title {
-    color: #3DD6D0;
+    color: #daa520;
     font-size: 20px;
     margin: 0 0 20px 0;
     text-align: center;
-    text-shadow: 0 0 10px rgba(61, 214, 208, 0.5);
+    text-shadow: 0 0 10px rgba(218, 165, 32, 0.5);
 }
 
 /* Event Card */
 .event-card {
-    background: linear-gradient(135deg, rgba(232, 76, 136, 0.1) 0%, rgba(155, 89, 182, 0.1) 100%);
-    border: 2px solid rgba(61, 214, 208, 0.3);
+    background: linear-gradient(135deg, rgba(139, 105, 20, 0.15) 0%, rgba(218, 165, 32, 0.1) 100%);
+    border: 2px solid rgba(184, 134, 11, 0.3);
     border-radius: 15px;
     padding: 20px;
     margin-bottom: 15px;
@@ -181,6 +183,7 @@
         opacity: 0;
         transform: translateY(20px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -189,8 +192,8 @@
 
 .event-card:hover {
     transform: translateY(-5px);
-    border-color: #E84C88;
-    box-shadow: 0 10px 30px rgba(232, 76, 136, 0.3);
+    border-color: #daa520;
+    box-shadow: 0 10px 30px rgba(218, 165, 32, 0.3);
 }
 
 .event-header {
@@ -202,7 +205,7 @@
 
 .event-icon {
     font-size: 28px;
-    filter: drop-shadow(0 0 8px rgba(245, 213, 71, 0.6));
+    filter: drop-shadow(0 0 8px rgba(218, 165, 32, 0.6));
 }
 
 .event-name {
@@ -226,7 +229,7 @@
     align-items: center;
     gap: 6px;
     margin: 0;
-    color: #3DD6D0;
+    color: #daa520;
     font-size: 14px;
 }
 
@@ -243,7 +246,7 @@
 
 .event-register-btn {
     display: inline-block;
-    background: linear-gradient(90deg, #E84C88 0%, #9B59B6 100%);
+    background: linear-gradient(90deg, #8b6914 0%, #daa520 100%);
     color: #fff;
     padding: 10px 20px;
     border-radius: 25px;
@@ -256,19 +259,19 @@
 }
 
 .event-register-btn:hover {
-    background: linear-gradient(90deg, #9B59B6 0%, #E84C88 100%);
-    border-color: #F5D547;
-    box-shadow: 0 5px 20px rgba(245, 213, 71, 0.4);
+    background: linear-gradient(90deg, #daa520 0%, #f0e68c 100%);
+    border-color: #b8860b;
+    box-shadow: 0 5px 20px rgba(218, 165, 32, 0.4);
     transform: scale(1.05);
 }
 
 .event-coming-soon {
-    color: #F5D547;
+    color: #f0e68c;
     font-size: 14px;
     font-style: italic;
     text-align: center;
     padding: 8px;
-    background: rgba(245, 213, 71, 0.1);
+    background: rgba(240, 230, 140, 0.1);
     border-radius: 10px;
 }
 
@@ -282,7 +285,7 @@
 .no-events-icon {
     font-size: 60px;
     margin-bottom: 20px;
-    filter: drop-shadow(0 0 15px rgba(232, 76, 136, 0.5));
+    filter: drop-shadow(0 0 15px rgba(218, 165, 32, 0.5));
 }
 
 .no-events p {
@@ -291,18 +294,18 @@
 }
 
 .no-events-subtitle {
-    color: #3DD6D0;
+    color: #daa520;
     font-size: 14px !important;
 }
 
 /* Footer */
 .event-modal-footer {
-    background: rgba(61, 214, 208, 0.1);
+    background: rgba(218, 165, 32, 0.1);
     padding: 15px;
     text-align: center;
-    color: #F5D547;
+    color: #f0e68c;
     font-size: 14px;
-    border-top: 1px solid rgba(61, 214, 208, 0.2);
+    border-top: 1px solid rgba(218, 165, 32, 0.2);
 }
 
 /* Mobile Responsive */
@@ -312,19 +315,19 @@
         max-height: 90vh;
         border-width: 2px;
     }
-    
+
     .event-modal-header h2 {
         font-size: 20px;
     }
-    
+
     .event-card {
         padding: 15px;
     }
-    
+
     .event-name {
         font-size: 18px;
     }
-    
+
     .event-details {
         flex-direction: column;
         gap: 8px;
@@ -333,13 +336,14 @@
 
 /* Accessibility */
 @media (prefers-reduced-motion: reduce) {
+
     .event-modal-container,
     .event-modal,
     .event-card {
         animation: none;
         transition: none;
     }
-    
+
     .event-modal-backdrop {
         animation: none;
     }
