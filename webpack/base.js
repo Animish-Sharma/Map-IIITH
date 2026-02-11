@@ -1,7 +1,7 @@
 const webpack = require('webpack');
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
-const {CleanWebpackPlugin} = require('clean-webpack-plugin');
+const { CleanWebpackPlugin } = require('clean-webpack-plugin');
 
 module.exports = {
     mode: 'development',
@@ -11,7 +11,7 @@ module.exports = {
         rules: [
             {
                 test: /\.css$/,
-                use: [{loader: 'style-loader'}, {loader: 'css-loader'}],
+                use: [{ loader: 'style-loader' }, { loader: 'css-loader' }],
             },
             {
                 test: /\.js$/,
@@ -39,6 +39,12 @@ module.exports = {
         hot: true,
         host: '0.0.0.0',
         port: 3000,
+        openPage: 'landing.html',
+        historyApiFallback: {
+            rewrites: [
+                { from: /^\/$/, to: '/landing.html' }
+            ]
+        }
     },
     plugins: [
         new CleanWebpackPlugin({

@@ -124,7 +124,7 @@ class EventModal {
                         `<a href="${event.registrationLink}" target="_blank" class="event-register-btn">
                             Register Now ✨
                         </a>` :
-                        '<div class="event-coming-soon">Registration opening soon!</div>'
+                        '<div class="event-coming-soon">Enjoy!</div>'
                     }
                 `;
 
